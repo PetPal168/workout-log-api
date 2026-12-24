@@ -9,6 +9,7 @@ class Config:
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     JWT_SECRET = os.environ.get("JWT_SECRET")  # required, no fallback
     SQLALCHEMY_DATABASE_URI = os.environ.get("DATABASE_URL")
+    APP_MODE = os.environ.get("APP_MODE", "default")
 
 class DevelopmentConfig(Config):
     DEBUG = True
